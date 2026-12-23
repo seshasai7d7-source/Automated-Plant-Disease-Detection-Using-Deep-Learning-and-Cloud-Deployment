@@ -1,0 +1,16 @@
+.venv/
+.train/
+.cache/
+.tools/
+.python/
+__pycache__/
+*.zip
+*.log
+*.tmp
+*.npy
+.streamlit/secrets.toml
+~$*
+template.docx
+report.py
+.local*/
+
