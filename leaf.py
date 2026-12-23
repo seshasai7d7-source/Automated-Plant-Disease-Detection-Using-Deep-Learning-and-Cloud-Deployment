@@ -56,5 +56,7 @@ def predict(bundle, image):
 
 
 def display(label):
-    return label.replace("Pepper__bell", "Bell pepper").replace("Tomato_Tomato_", "Tomato_").replace("Spider_mites_Two_spotted_spider_mite", "Spider mites").replace("___", "_").replace("__", "_").replace("_", " ").strip()
+    name = label.replace("Pepper__bell", "Bell pepper").replace("Tomato__Tomato_", "Tomato_")
+    name = name.replace("YellowLeaf", "Yellow leaf").replace("Spider_mites_Two_spotted_spider_mite", "Spider mites")
+    return " ".join(name.replace("_", " ").split())
 
