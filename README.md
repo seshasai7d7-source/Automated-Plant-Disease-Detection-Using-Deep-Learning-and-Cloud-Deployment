@@ -2,7 +2,7 @@
 
 A Streamlit app for screening tomato, potato and bell pepper leaf photos. It uses a frozen MobileNetV3 Small backbone with a trained 15-class head. Each result includes an image-specific Grad-CAM overlay. The model and label order are bundled in [model.pt](model.pt).
 
-The Streamlit app has been tested locally. Cloud publication is pending account sign-in.
+**[Open Leaf check on Streamlit Community Cloud](https://leaf-check-seshasai.streamlit.app/)**
 
 ## Run the app
 
